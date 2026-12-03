@@ -1,0 +1,161 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #fffaf2;
+    color: #40394a;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(to right, #d8c3ed, #f5cedb);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #59436d;
+}
+
+h1 { font-size: 38px; }
+h2 { font-size: 28px; }
+h3 { font-size: 23px; }
+h4 { font-size: 21px; }
+h5 { font-size: 19px; }
+h6 { font-size: 17px; }
+
+nav {
+    background-color: #59436d;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    margin: 5px 10px;
+    padding: 5px 12px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: #82669c;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #dddddd;
+}
+
+h2 {
+    border-bottom: 2px solid #e9dff5;
+    padding-bottom: 10px;
+}
+
+.hobby-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hobby {
+    flex: 1;
+    min-width: 200px;
+    background-color: #f9edf1;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.hobby:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 12px #dddddd;
+}
+
+.hobby img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.plane {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #59436d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #82669c;
+}
+
+#project {
+    background-color: #eaf4ef;
+}
+
+.note {
+    background-color: #fff3d6;
+    border-left: 4px solid #d4a85a;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.note h6 {
+    margin: 5px 0;
+}
+
+a {
+    color: #624278;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    min-height: 200px;
+    border: none;
+    border-radius: 12px;
+}
+
+footer {
+    background-color: #59436d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
